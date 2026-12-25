@@ -9,7 +9,7 @@ services:
       - "5432:5432"
 
   kafka0:
-    image: confluentinc/cp-kafka:8.0.3
+    image: confluentinc/cp-kafka:8.4.1
     container_name: kafka0
     ports:
       - "9092:9092"
@@ -31,7 +31,7 @@ services:
       - network0
 
   kafka1:
-    image: confluentinc/cp-kafka:8.0.3
+    image: confluentinc/cp-kafka:8.4.1
     container_name: kafka1
     ports:
       - "9094:9094"
